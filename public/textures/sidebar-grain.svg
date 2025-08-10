@@ -1,0 +1,11 @@
+<svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="grain">
+      <feTurbulence baseFrequency="0.7" numOctaves="3" stitchTiles="stitch"/>
+      <feComponentTransfer>
+        <feFuncA type="discrete" tableValues="0 .3 0 .3 0 .3"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="150" height="150" fill="#000000" filter="url(#grain)" opacity="0.03"/>
+</svg>
